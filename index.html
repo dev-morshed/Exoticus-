@@ -1,0 +1,886 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exoticus - Premium Cannabis Craftsmanship</title>
+<meta name="description" content="Exoticus represents the pinnacle of cannabis craftsmanship, combining nature's wisdom with scientific precision to deliver exceptional wellness products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#F07433',
+secondary: '#AAFF03'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+},
+fontFamily: {
+'pacifico': ['Pacifico', 'serif'],
+'inter': ['Inter', 'sans-serif']
+}
+}
+}
+}
+</script>
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+body {
+font-family: 'Inter', sans-serif;
+}
+.hero-bg {
+background-image: url('https://media.bizj.us/view/img/12261244/20200513150242*900xx3024-3024-0-504.jpg');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+.parallax-section {
+background-attachment: fixed;
+background-size: cover;
+background-position: center;
+}
+.glass-effect {
+backdrop-filter: blur(10px);
+background: rgba(255, 255, 255, 0.1);
+}
+.nav-link {
+transition: all 0.3s ease;
+position: relative;
+}
+.nav-link::after {
+content: '';
+position: absolute;
+bottom: -2px;
+left: 0;
+width: 0;
+height: 2px;
+background: #2D5016;
+transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+width: 100%;
+}
+.card-hover {
+transition: all 0.3s ease;
+}
+.card-hover:hover {
+transform: translateY(-8px);
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+.strain-card {
+background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(248, 250, 252, 0.9) 100%);
+backdrop-filter: blur(10px);
+}
+.facility-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2rem;
+}
+.timeline-item {
+position: relative;
+padding-left: 3rem;
+}
+.timeline-item::before {
+content: '';
+position: absolute;
+left: 0;
+top: 0.5rem;
+width: 12px;
+height: 12px;
+background: #2D5016;
+border-radius: 50%;
+}
+.timeline-item::after {
+content: '';
+position: absolute;
+left: 5px;
+top: 1.25rem;
+width: 2px;
+height: calc(100% + 2rem);
+background: linear-gradient(to bottom, #2D5016, transparent);
+}
+.timeline-item:last-child::after {
+display: none;
+}
+</style>
+</head>
+<body class="bg-white font-inter">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+ <div class="flex items-center">
+<img src="https://i.postimg.cc/Bnb0CcJ8/E1-logo.png" alt="Exoticus logo — Hybrid cap variant" class="h-16 w-auto">
+
+
+<span class="font-['Pacifico'] text-4xl text-secondary">EXOTICUS </span>
+
+</div>
+         
+<div class="hidden md:flex items-center space-x-8">
+<a href="#home" class="nav-link text-gray-700 hover:text-primary font-medium">Home</a>
+<a href="#facility" class="nav-link text-gray-700 hover:text-primary font-medium">Our Facility</a>
+<a href="#strains" class="nav-link text-gray-700 hover:text-primary font-medium">Our Strains</a>
+<a href="#story" class="nav-link text-gray-700 hover:text-primary font-medium">Our Story</a>
+<a href="#brand" class="nav-link text-gray-700 hover:text-primary font-medium">Our Brand</a>
+<a href="#merchandise" class="nav-link text-gray-700 hover:text-primary font-medium">Merchandise</a>
+<a href="#locations" class="nav-link text-gray-700 hover:text-primary font-medium">Where To Buy</a>
+<a href="#contact" class="nav-link text-gray-700 hover:text-primary font-medium">Contact</a>
+</div>
+<button class="md:hidden w-8 h-8 flex items-center justify-center">
+<i class="ri-menu-line text-xl text-gray-700"></i>
+</button>
+</div>
+</div>
+</nav>
+
+
+<!-- Hero Section -->
+<section id="home" class="hero-bg min-h-screen flex items-center relative">
+<div class="absolute inset-0 bg-gradient-to-r from-black/40 via-black/20 to-transparent"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full">
+<div class="max-w-2xl">
+<h1 class="text-5xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+Premium Cannabis
+<span class="text-secondary block">Craftsmanship</span>
+</h1>
+<p class="text-xl text-white/90 mb-8 leading-relaxed">
+
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+  
+</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="!rounded-button whitespace-nowrap bg-primary text-white px-8 py-4 font-semibold hover:bg-primary/90 transition-colors">
+Explore Our Strains
+</button>
+<button class="!rounded-button whitespace-nowrap border-2 border-white text-white px-8 py-4 font-semibold hover:bg-white hover:text-primary transition-colors">
+Visit Our Facility
+</button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-16 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-green-100 p-8 rounded-xl shadow-sm text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+<i class="ri-award-line ri-2x text-primary"></i>
+</div>
+<h3 class="font-['Playfair_Display'] text-xl font-semibold mb-3">Award Winning</h3>
+<p class="text-gray-600"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+  </p>
+</div>
+<div class="bg-green-100 p-8 rounded-xl shadow-sm text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+<i class="ri-shield-check-line ri-2x text-primary"></i>
+</div>
+<h3 class="font-['Playfair_Display'] text-xl font-semibold mb-3">OMMA Compliant</h3>
+<p class="text-gray-600"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+<div class="bg-green-100 p-8 rounded-xl shadow-sm text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-4">
+<i class="ri-microscope-line ri-2x text-primary"></i>
+</div>
+<h3 class="font-['Playfair_Display'] text-xl font-semibold mb-3">Lab Tested</h3>
+<p class="text-gray-600"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+</div>
+</section>
+
+
+<!-- Brand Pillars -->
+<!-- <section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Our Foundation</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Built on three core principles that guide every aspect of our cultivation and business practices
+</p>
+</div>
+
+
+
+<div class="grid md:grid-cols-3 gap-8">
+<div class="card-hover bg-green-200 p-8 rounded-2xl text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-2xl mx-auto mb-6">
+<i class="ri-hammer-line text-2xl text-primary"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Craftsmanship</h3>
+<p class="text-gray-600 leading-relaxed">
+Every plant is cultivated with meticulous attention to detail, combining traditional growing wisdom with cutting-edge agricultural technology.
+</p>
+</div>
+<div class="card-hover bg-green-200 p-8 rounded-2xl text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-2xl mx-auto mb-6">
+<i class="ri-leaf-line text-2xl text-primary"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Nature</h3>
+<p class="text-gray-600 leading-relaxed">
+We honor the natural essence of cannabis through sustainable practices, organic methods, and environmental stewardship.
+</p>
+</div>
+<div class="card-hover bg-green-200 p-8 rounded-2xl text-center">
+<div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-2xl mx-auto mb-6">
+<i class="ri-heart-pulse-line text-2xl text-primary"></i>
+</div>
+<h3 class="text-2xl font-bold text-gray-900 mb-4">Wellness</h3>
+<p class="text-gray-600 leading-relaxed">
+Our products are designed to enhance well-being, providing therapeutic benefits through carefully balanced cannabinoid profiles.
+</p>
+</div>
+</div>
+</div>
+</section> -->
+<!-- Featured Strains -->
+
+
+
+<section id="strains" class="py-20">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Featured Strains</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+
+<!-- <div class="strain-card rounded-2xl overflow-hidden card-hover"> -->
+
+	<div class="strain-card rounded-2xl overflow-hidden card-hover bg-green/70 backdrop-blur-md border border-green/20 shadow-4g">
+
+
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://i.postimg.cc/7LJxMMwc/IMG-4312-2.jpg')"></div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-3">
+<h3 class="text-xl font-bold text-gray-900"> Indica dominant flower</h3>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">Indica</span>
+</div>
+<div class="flex gap-4 mb-4">
+<span class="text-sm text-gray-600"></span>
+<span class="text-sm text-gray-600"></span>
+</div>
+<p class="text-gray-600 text-sm leading-relaxed">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+</p>
+</div>
+</div>
+
+
+<div class="strain-card rounded-2xl overflow-hidden card-hover bg-green/70 backdrop-blur-md border border-green/20 shadow-4g">
+
+
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://i.postimg.cc/GhcCFF2h/Exoticus-Sativa-Packaging-Bag-1.png')"></div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-3">
+<h3 class="text-xl font-bold text-gray-900">Sativa Bag </h3>
+<span class="bg-secondary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">Sativa</span>
+</div>
+<div class="flex gap-4 mb-4">
+<span class="text-sm text-gray-600"></span>
+<span class="text-sm text-gray-600"></span>
+</div>
+<p class="text-gray-600 text-sm leading-relaxed">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+<div class="strain-card rounded-2xl overflow-hidden card-hover bg-green/70 backdrop-blur-md border border-green/20 shadow-4g">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://i.postimg.cc/QN7QQ7PC/Exoticus-Hybrid-Packaging-Bag-1.png')"></div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-3">
+<h3 class="text-xl font-bold text-gray-900">Hybrid Bag</h3>
+<span class="bg-secondary/10 text-primary  px-3 py-1 rounded-full text-sm font-medium">Hybrid</span>
+</div>
+<div class="flex gap-4 mb-4">
+<span class="text-sm text-gray-600"></span>
+<span class="text-sm text-gray-600"></span>
+</div>
+<p class="text-gray-600 text-sm leading-relaxed">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+</div>
+<div class="text-center mt-12">
+<button class="!rounded-button whitespace-nowrap bg-primary text-white px-8 py-4 font-semibold hover:bg-primary/90 transition-colors">
+View All Strains
+</button>
+</div>
+</div>
+</section>
+
+<!-- Facility Section -->
+<section id="facility" class="py-20 bg-orange-200">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Our Cultivation Facility</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+<div class="facility-grid">
+<div class="bg-white rounded-2xl overflow-hidden card-hover">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_webp,s_webp/fluence-led.com/wp-content/uploads/2025/01/Bostica-24-min-min.webp')"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-900 mb-3">Growing Rooms</h3>
+<p class="text-gray-600 leading-relaxed">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+<div class="bg-white rounded-2xl overflow-hidden card-hover">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR6kzu3e3QirImAC9D45WPESUVPPMFEFxReQ&s')"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-900 mb-3">Processing Lab</h3>
+<p class="text-gray-600 leading-relaxed">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+<div class="bg-white rounded-2xl overflow-hidden card-hover">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://procanna-usa.com/wp-content/uploads/2023/01/Cannabis-Quality-Control.jpg')"></div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-900 mb-3">Quality Control</h3>
+<p class="text-gray-600 leading-relaxed">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Story Section -->
+<section id="story" class="py-20">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Our Story</h2>
+<p class="text-lg text-gray-600 mb-6 leading-relaxed">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<p class="text-lg text-gray-600 mb-8 leading-relaxed">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<div class="space-y-6">
+<div class="timeline-item">
+<h4 class="font-bold text-gray-900 mb-2">2018 - Foundation</h4>
+<p class="text-gray-600"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+<div class="timeline-item">
+<h4 class="font-bold text-gray-900 mb-2">2020 - Innovation</h4>
+<p class="text-gray-600"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+<div class="timeline-item">
+<h4 class="font-bold text-gray-900 mb-2">2022 - Recognition</h4>
+<p class="text-gray-600"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+<div class="timeline-item">
+<h4 class="font-bold text-gray-900 mb-2">2024 - Expansion</h4>
+<p class="text-gray-600"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+</div>
+<div class="h-96 lg:h-full bg-cover bg-center rounded-2xl" style="background-image: url('https://readdy.ai/api/search-image?query=Cannabis%20cultivation%20team%20of%20professional%20growers%20in%20modern%20facility%2C%20diverse%20group%20of%20agricultural%20specialists%2C%20clean%20growing%20environment%2C%20advanced%20cultivation%20technology%2C%20team%20collaboration%20in%20premium%20cannabis%20facility%2C%20professional%20agricultural%20workforce&width=600&height=800&seq=story001&orientation=portrait')"></div>
+</div>
+</div>
+</section>
+<!-- Brand Section -->
+<section id="brand" class="py-20 bg-green-100">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Our Brand</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+<div class="grid lg:grid-cols-2 gap-16 items-center mb-20">
+<div>
+<h3 class="text-3xl font-bold text-gray-900 mb-6">Brand Philosophy</h3>
+<p class="text-lg text-gray-600 mb-6 leading-relaxed">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<div class="w-8 h-8 flex items-center justify-center bg-primary/10 rounded-full mt-1">
+<i class="ri-check-line text-primary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900 mb-1">Authenticity</h4>
+<p class="text-gray-600"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-8 h-8 flex items-center justify-center bg-primary/10 rounded-full mt-1">
+<i class="ri-check-line text-primary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900 mb-1">Innovation</h4>
+<p class="text-gray-600"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-8 h-8 flex items-center justify-center bg-primary/10 rounded-full mt-1">
+<i class="ri-check-line text-primary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900 mb-1">Sustainability</h4>
+<p class="text-gray-600"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+</div>
+</div>
+</div>
+
+
+
+<div
+  class="w-[500px] h-[550px] bg-cover bg-center rounded-2xl"
+  style="background-image: url('https://i.postimg.cc/Y03qbzZ1/Exoticus-Hybrid-Bottle-Sticker.jpg')"
+></div>
+
+
+
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+  <div
+    class="w-[500px] h-[550px] bg-cover bg-center rounded-2xl order-2 lg:order-1"
+    style="background-image: url('https://i.postimg.cc/bvwnfspL/Exoticus-Indica-Bottle-Sticker.jpg')"
+  ></div>
+</div>
+
+
+<div class="order-1 lg:order-2">
+<h3 class="text-3xl font-bold text-gray-900 mb-6">Visual Identity</h3>
+<p class="text-lg text-gray-600 mb-6 leading-relaxed">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+</p>
+<div class="grid grid-cols-2 gap-6">
+<div class="text-center p-6 bg-white rounded-xl">
+<div class="w-12 h-12 bg-primary/10 rounded-xl mx-auto mb-3 flex items-center justify-center">
+<i class="ri-palette-line text-primary text-xl"></i>
+</div>
+<h4 class="font-semibold text-gray-900 mb-1"> Lorem ipsum dolor sit amet, </h4>
+<p class="text-sm text-gray-600">Natural greens, warm earth tones</p>
+</div>
+<div class="text-center p-6 bg-white rounded-xl">
+<div class="w-12 h-12 bg-primary/10 rounded-xl mx-auto mb-3 flex items-center justify-center">
+<i class="ri-text text-primary text-xl"></i>
+</div>
+<h4 class="font-semibold text-gray-900 mb-1"> Lorem ipsum dolor sit amet, </h4>
+<p class="text-sm text-gray-600">Modern, clean, readable fonts</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Merchandise Section -->
+<section id="merchandise" class="py-20">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Merchandise</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-orange-100 rounded-2xl overflow-hidden card-hover">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://i.postimg.cc/vmfCLNFK/IMG-4342-1.jpg')"></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">Hybrid</h3>
+<p class="text-gray-600 text-sm mb-4">Organic cotton tees with subtle Exoticus branding</p>
+<div class="flex justify-between items-center">
+<span class="text-2xl font-bold text-primary">$28</span>
+<button class="!rounded-button whitespace-nowrap bg-primary text-white px-4 py-2 text-sm font-medium hover:bg-primary/90 transition-colors">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="bg-orange-100 rounded-2xl overflow-hidden card-hover">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://i.postimg.cc/7LJxMMwc/IMG-4312-2.jpg')"></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">Indica</h3>
+<p class="text-gray-600 text-sm mb-4">Premium fleece with embroidered logo</p>
+<div class="flex justify-between items-center">
+<span class="text-2xl font-bold text-primary">$68</span>
+<button class="!rounded-button whitespace-nowrap bg-primary text-white px-4 py-2 text-sm font-medium hover:bg-primary/90 transition-colors">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="bg-orange-100 rounded-2xl overflow-hidden card-hover">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://i.postimg.cc/yxyF7pYD/Exoticus-Sativa-Packaging-Bag.jpg')"></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">Sativa Bag</h3>
+<p class="text-gray-600 text-sm mb-4">Eco-friendly borosilicate glass bottles</p>
+<div class="flex justify-between items-center">
+<span class="text-2xl font-bold text-primary">$35</span>
+<button class="!rounded-button whitespace-nowrap bg-primary text-white px-4 py-2 text-sm font-medium hover:bg-primary/90 transition-colors">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+<div class="bg-orange-100 rounded-2xl overflow-hidden card-hover">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://i.postimg.cc/tJjMrcMX/Exoticus-Hybrid-Packaging-Bag.jpg')"></div>
+<div class="p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-2">Hybrid Bag</h3>
+<p class="text-gray-600 text-sm mb-4">Handcrafted wooden storage solutions</p>
+<div class="flex justify-between items-center">
+<span class="text-2xl font-bold text-primary">$95</span>
+<button class="!rounded-button whitespace-nowrap bg-primary text-white px-4 py-2 text-sm font-medium hover:bg-primary/90 transition-colors">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="text-center mt-12">
+<button class="!rounded-button whitespace-nowrap bg-primary text-white px-8 py-4 font-semibold hover:bg-primary/90 transition-colors">
+View Full Collection
+</button>
+</div>
+</div>
+</section>
+
+
+<!-- Where To Buy Section -->
+<section id="locations" class="py-20 bg-orange-100">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Where To Buy</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+<div class="grid lg:grid-cols-3 gap-8 mb-16">
+<div class="lg:col-span-2">
+<div class="h-96 bg-cover bg-center rounded-2xl" style="background-image: url('https://public.readdy.ai/gen_page/map_placeholder_1280x720.png')"></div>
+</div>
+<div class="space-y-4">
+<h3 class="text-2xl font-bold text-gray-900 mb-6">Find Locations</h3>
+<div class="space-y-4">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Search by City</label>
+<div class="relative">
+<input type="text" placeholder="Enter city name..." class="w-full px-4 py-3 pl-10 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+<div class="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 flex items-center justify-center">
+<i class="ri-search-line text-gray-400"></i>
+</div>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Filter by Distance</label>
+<select class="w-full px-4 py-3 pr-8 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+<option>Within 5 miles</option>
+<option>Within 10 miles</option>
+<option>Within 25 miles</option>
+<option>Within 50 miles</option>
+</select>
+</div>
+<button class="!rounded-button whitespace-nowrap w-full bg-primary text-white py-3 font-semibold hover:bg-primary/90 transition-colors">
+Search Locations
+</button>
+</div>
+</div>
+</div>
+
+
+
+<!-- 
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-white p-6 rounded-2xl card-hover">
+<div class="flex justify-between items-start mb-4">
+<h4 class="text-lg font-bold text-gray-900">Green Leaf Dispensary</h4>
+<span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs font-medium">Open</span>
+</div>
+<div class="space-y-2 text-sm text-gray-600 mb-4">
+<div class="flex items-center gap-2">
+<i class="ri-map-pin-line w-4 h-4 flex items-center justify-center"></i>
+<span>1234 Main Street, Oklahoma City, OK 73102</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="ri-phone-line w-4 h-4 flex items-center justify-center"></i>
+<span>(405) 555-0123</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="ri-time-line w-4 h-4 flex items-center justify-center"></i>
+<span>9:00 AM - 9:00 PM</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-sm text-gray-500">2.3 miles away</span>
+<button class="!rounded-button whitespace-nowrap bg-primary/10 text-primary px-4 py-2 text-sm font-medium hover:bg-primary/20 transition-colors">
+Get Directions
+</button>
+</div>
+</div>
+<div class="bg-white p-6 rounded-2xl card-hover">
+<div class="flex justify-between items-start mb-4">
+<h4 class="text-lg font-bold text-gray-900">Natural Wellness Co.</h4>
+<span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs font-medium">Open</span>
+</div>
+<div class="space-y-2 text-sm text-gray-600 mb-4">
+<div class="flex items-center gap-2">
+<i class="ri-map-pin-line w-4 h-4 flex items-center justify-center"></i>
+<span>5678 Cannabis Ave, Tulsa, OK 74101</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="ri-phone-line w-4 h-4 flex items-center justify-center"></i>
+<span>(918) 555-0456</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="ri-time-line w-4 h-4 flex items-center justify-center"></i>
+<span>10:00 AM - 8:00 PM</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-sm text-gray-500">0.8 miles away</span>
+<button class="!rounded-button whitespace-nowrap bg-primary/10 text-primary px-4 py-2 text-sm font-medium hover:bg-primary/20 transition-colors">
+Get Directions
+</button>
+</div>
+</div>
+<div class="bg-white p-6 rounded-2xl card-hover">
+<div class="flex justify-between items-start mb-4">
+<h4 class="text-lg font-bold text-gray-900">Premium Cannabis Store</h4>
+<span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded-full text-xs font-medium">Closes Soon</span>
+</div>
+<div class="space-y-2 text-sm text-gray-600 mb-4">
+<div class="flex items-center gap-2">
+<i class="ri-map-pin-line w-4 h-4 flex items-center justify-center"></i>
+<span>9012 Wellness Blvd, Norman, OK 73069</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="ri-phone-line w-4 h-4 flex items-center justify-center"></i>
+<span>(405) 555-0789</span>
+</div>
+<div class="flex items-center gap-2">
+<i class="ri-time-line w-4 h-4 flex items-center justify-center"></i>
+<span>8:00 AM - 10:00 PM</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-sm text-gray-500">4.1 miles away</span>
+<button class="!rounded-button whitespace-nowrap bg-primary/10 text-primary px-4 py-2 text-sm font-medium hover:bg-primary/20 transition-colors">
+Get Directions
+</button>
+</div>
+</div>
+</div>
+</div> -->
+</section>
+<!-- Contact Section -->
+<section id="contact" class="py-20 bg-green-100">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+</div>
+<div class="grid lg:grid-cols-2 gap-16">
+<div>
+<h3 class="text-2xl font-bold text-gray-900 mb-6">Contact Information</h3>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+<i class="ri-map-pin-line text-xl text-primary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900 mb-1">Address</h4>
+<p class="text-gray-600">1234 Cannabis Avenue<br>Oklahoma City, OK 73102</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+<i class="ri-phone-line text-xl text-primary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900 mb-1">Phone</h4>
+<p class="text-gray-600">(405) 555-0123</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+<i class="ri-mail-line text-xl text-primary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900 mb-1">Email</h4>
+<p class="text-gray-600">info@exoticus.com</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg">
+<i class="ri-time-line text-xl text-primary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-gray-900 mb-1">Business Hours</h4>
+<p class="text-gray-600">Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-2xl">
+<h3 class="text-2xl font-bold text-gray-900 mb-6">Send us a Message</h3>
+<form class="space-y-6">
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="John">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Doe">
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+<input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="john@example.com">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Product Inquiry">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+<textarea rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Tell us about your inquiry..."></textarea>
+</div>
+<button type="submit" class="!rounded-button whitespace-nowrap w-full bg-primary text-white py-4 font-semibold hover:bg-primary/90 transition-colors">
+Send Message
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-orange-700 text-white py-16">
+<div class="max-w-7xl mx-auto px-6 lg:px-8">
+<div class="grid md:grid-cols-4 gap-8">
+<div class="md:col-span-2">
+<span class="text-3xl font-pacifico text-white mb-4 block">Exoticus</span>
+<p class="text-gray-300 mb-6 leading-relaxed max-w-md">
+ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+<div class="flex gap-4">
+<div class="w-10 h-10 flex items-center justify-center bg-white/10 rounded-lg hover:bg-white/20 transition-colors cursor-pointer">
+<i class="ri-facebook-line text-lg"></i>
+</div>
+<div class="w-10 h-10 flex items-center justify-center bg-white/10 rounded-lg hover:bg-white/20 transition-colors cursor-pointer">
+<i class="ri-instagram-line text-lg"></i>
+</div>
+<div class="w-10 h-10 flex items-center justify-center bg-white/10 rounded-lg hover:bg-white/20 transition-colors cursor-pointer">
+<i class="ri-twitter-line text-lg"></i>
+</div>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-white mb-4">Quick Links</h4>
+<ul class="space-y-2">
+<li><a href="#facility" class="text-gray-300 hover:text-white transition-colors">Our Facility</a></li>
+<li><a href="#strains" class="text-gray-300 hover:text-white transition-colors">Our Strains</a></li>
+<li><a href="#story" class="text-gray-300 hover:text-white transition-colors">Our Story</a></li>
+<li><a href="#contact" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-white mb-4">Legal</h4>
+<ul class="space-y-2">
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors">Privacy Policy</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors">Terms of Service</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors">OMMA Compliance</a></li>
+<li><a href="#" class="text-gray-300 hover:text-white transition-colors">Lab Results</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-12 pt-8 text-center">
+<p class="text-white">
+© 2025 Exoticus. All rights reserved. 
+</p>
+</div>
+</div>
+</footer>
+<script id="navigation-script">
+document.addEventListener('DOMContentLoaded', function() {
+const navLinks = document.querySelectorAll('.nav-link');
+const sections = document.querySelectorAll('section[id]');
+function updateActiveNav() {
+let current = '';
+sections.forEach(section => {
+const sectionTop = section.offsetTop;
+const sectionHeight = section.clientHeight;
+if (window.scrollY >= (sectionTop - 100)) {
+current = section.getAttribute('id');
+}
+});
+navLinks.forEach(link => {
+link.classList.remove('text-primary');
+if (link.getAttribute('href') === '#' + current) {
+link.classList.add('text-primary');
+}
+});
+}
+window.addEventListener('scroll', updateActiveNav);
+navLinks.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href').substring(1);
+const targetSection = document.getElementById(targetId);
+if (targetSection) {
+window.scrollTo({
+top: targetSection.offsetTop - 80,
+behavior: 'smooth'
+});
+}
+});
+});
+});
+</script>
+<script id="form-script">
+document.addEventListener('DOMContentLoaded', function() {
+const contactForm = document.querySelector('form');
+contactForm.addEventListener('submit', function(e) {
+e.preventDefault();
+const formData = new FormData(this);
+const formObject = {};
+formData.forEach((value, key) => {
+formObject[key] = value;
+});
+alert('Thank you for your message! We will get back to you within 24 hours.');
+this.reset();
+});
+});
+</script>
+<script id="mobile-menu-script">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuBtn = document.querySelector('.md\\:hidden button');
+const navMenu = document.querySelector('.md\\:flex');
+mobileMenuBtn.addEventListener('click', function() {
+navMenu.classList.toggle('hidden');
+navMenu.classList.toggle('flex');
+navMenu.classList.toggle('flex-col');
+navMenu.classList.toggle('absolute');
+navMenu.classList.toggle('top-full');
+navMenu.classList.toggle('left-0');
+navMenu.classList.toggle('w-full');
+navMenu.classList.toggle('bg-white');
+navMenu.classList.toggle('shadow-lg');
+navMenu.classList.toggle('p-6');
+});
+});
+</script>
+
+
+
+</body>
+</html>
